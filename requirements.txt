@@ -1,0 +1,10 @@
+streamlit
+streamlit_extras
+biopython
+numpy
+pandas
+tqdm
+matplotlib
+seaborn
+scikit-learn
+requests
